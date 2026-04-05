@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Mono:wght@300;400;500&display=swap');
+
+/* ─── CSS VARIABLES ─────────────────────────────────────────────────────────── */
+:root {
+  --bg-base:        #0d0d1a;
+  --bg-surface:     rgba(255, 255, 255, 0.035);
+  --bg-surface-hover: rgba(255, 255, 255, 0.055);
+  --bg-modal:       #13131f;
+
+  --border:         rgba(255, 255, 255, 0.07);
+  --border-strong:  rgba(255, 255, 255, 0.12);
+
+  --text-primary:   #e0e0e0;
+  --text-secondary: #888;
+  --text-muted:     #555;
+  --text-white:     #ffffff;
+
+  --accent:         #7C3AED;
+  --accent-light:   rgba(124, 58, 237, 0.2);
+  --accent-border:  rgba(124, 58, 237, 0.35);
+
+  --green:          #51CF66;
+  --red:            #FF6B6B;
+  --yellow:         #FFD43B;
+  --blue:           #74C0FC;
+
+  --radius-sm:      6px;
+  --radius-md:      10px;
+  --radius-lg:      14px;
+  --radius-xl:      18px;
+
+  --font-display:   'Syne', sans-serif;
+  --font-mono:      'DM Mono', monospace;
+
+  --shadow-glow:    0 0 40px rgba(124, 58, 237, 0.12);
+}
+
+/* ─── RESET ─────────────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── SCROLLBAR ─────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(124, 58, 237, 0.35); border-radius: 2px; }
+
+/* ─── FORM ELEMENTS ─────────────────────────────────────────────────────────── */
+select option { background: #1a1a2e; color: #fff; }
+input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(1); opacity: 0.4; }
+
+/* ─── UTILITY CLASSES ───────────────────────────────────────────────────────── */
+.surface {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-family: var(--font-mono);
+}
+
+.pill--income  { background: rgba(81, 207, 102, 0.1); color: var(--green); }
+.pill--expense { background: rgba(255, 107, 107, 0.1); color: var(--red); }
+.pill--completed { background: rgba(116, 192, 252, 0.1); color: var(--blue); }
+.pill--pending   { background: rgba(255, 212, 59, 0.1);  color: var(--yellow); }
+
+.label {
+  font-size: 10px;
+  color: var(--text-secondary);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-family: var(--font-mono);
+}
+
+.display-value {
+  font-family: var(--font-display);
+  font-weight: 800;
+  color: var(--text-white);
+  letter-spacing: -0.5px;
+}
